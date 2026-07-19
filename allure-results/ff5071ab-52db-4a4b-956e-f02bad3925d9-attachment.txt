@@ -1,0 +1,125 @@
+the value peas
+ds
+s
+the data tread from the file{
+  "company": {
+    "id": 1001,
+    "name": "Tech Solutions Pvt Ltd",
+    "location": {
+      "country": "India",
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "address": {
+        "building": "Cyber Towers",
+        "street": "HITEC City",
+        "pincode": "500081"
+      }
+    },
+    "departments": [
+      {
+        "departmentId": 10,
+        "departmentName": "Quality Assurance",
+        "manager": {
+          "employeeId": 501,
+          "name": "Rajesh Kumar",
+          "email": "rajesh.kumar@techsolutions.com"
+        },
+        "employees": [
+          {
+            "employeeId": 100,
+            "name": "Durga Prasad",
+            "designation": "Senior QA Engineer",
+            "salary": 85000,
+            "skills": [
+              "Java",
+              "Selenium",
+              "Playwright",
+              "Rest Assured"
+            ],
+            "address": {
+              "city": "Hyderabad",
+              "state": "Telangana"
+            },
+            "projects": [
+              {
+                "projectId": "P101",
+                "projectName": "Claims Automation",
+                "client": {
+                  "name": "ABC Insurance",
+                  "country": "USA"
+                }
+              },
+              {
+                "projectId": "P102",
+                "projectName": "API Testing",
+                "client": {
+                  "name": "XYZ Health",
+                  "country": "Canada"
+                }
+              }
+            ]
+          },
+          {
+            "employeeId": 101,
+            "name": "Anjali",
+            "designation": "Automation Tester",
+            "salary": 70000,
+            "skills": [
+              "Java",
+              "TestNG",
+              "Cucumber"
+            ],
+            "address": {
+              "city": "Bengaluru",
+              "state": "Karnataka"
+            },
+            "projects": []
+          }
+        ]
+      },
+      {
+        "departmentId": 20,
+        "departmentName": "Development",
+        "manager": {
+          "employeeId": 601,
+          "name": "Suresh Reddy",
+          "email": "suresh.reddy@techsolutions.com"
+        },
+        "employees": [
+          {
+            "employeeId": 200,
+            "name": "Ravi",
+            "designation": "Software Engineer",
+            "salary": 90000,
+            "skills": [
+              "Java",
+              "Spring Boot",
+              "Microservices"
+            ],
+            "address": {
+              "city": "Pune",
+              "state": "Maharashtra"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "createdBy": "Admin",
+    "createdDate": "2026-07-10",
+    "version": "1.0",
+    "active": true
+  }
+}
+the company names from json file [object Object]
+the company details:  1001
+the metadata values from json are:  Admin
+the type of department is:  object
+the id value of first employee details are : 100
+the designation value of first employee details are : Senior QA Engineer
+the skills of first employee: Java,Selenium,Playwright,Rest Assured
+the employee details from first jason object: 10
+the employee details from first jason object:  20
+[ 'java' ]
+[ 'JAVA', 'CSS', 'HTML', 'ORACLE' ]

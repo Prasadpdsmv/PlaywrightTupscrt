@@ -1,0 +1,2 @@
+the data from the array ram
+ the row data is ram,p,12,1234@gmail.com,23000,QA,
