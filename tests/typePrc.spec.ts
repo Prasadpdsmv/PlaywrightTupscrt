@@ -91,8 +91,13 @@ test('the object validations', {tag: '@objects'}, async({})=>{
     console.log(nameValue);
 
     nameValue=nameValue.concat('vara maruhti ')
-
     console.log(nameValue);
+    function namingFunction(tyupeName:string): string{
 
+        console.log(`my name is ${tyupeName}`);
 
+        return `my name is ${tyupeName}`;
+    }
+    const name=namingFunction('prasad');
+    console.log(name)
 })

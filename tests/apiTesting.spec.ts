@@ -3,7 +3,7 @@ import { request } from 'node:https';
 import { parse } from 'node:path';
 import { json } from 'node:stream/consumers';
 
-import{fs} from 'fs';
+//import{fs} from 'fs';
 import { writeFile } from 'node:fs';
 
 test('api get testing', async({request}) => {
@@ -63,7 +63,7 @@ test('api testing with put ',{ tag: '@api1' }, async({request}) =>{
 
 })
 
-test('the get api ', {tag:'apil2'}, async({request}) =>{
+test('the get api ', {tag:'@apil2'}, async({request}) =>{
 
   const response =await request.get('https://automationexercise.com/api/brandsList');
 
